@@ -17,13 +17,13 @@
     "@types/express": "^5.0.6",
     "@types/node": "^24.10.2",
     "@types/ws": "^8.18.1",
-    "axios": "^1.13.2",
+    "axios": "^1.22.0",
     "express": "^5.2.1",
     "express-rate-limit": "^7.1.5",
     "helmet": "^7.1.0",
-    "sqlite3": "^5.1.7",
+    "sqlite3": "^6.0.1",
     "ts-node": "^10.9.2",
     "typescript": "^5.9.3",
-    "ws": "^8.18.3"
+    "ws": "^8.23.0"
   }
 }
